@@ -1,1 +1,1 @@
-Función en R para obtener y parsear los valores del dolar desde [dolarAPI]("https://dolarapi.com/docs/argentina/operations/get-dolares.html")
+Función en R para obtener y parsear los valores del dolar desde [dolarAPI](https://dolarapi.com/docs/argentina/operations/get-dolares.html) 
